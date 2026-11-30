@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" role="img" aria-label="Attachment payback ranking: three tiers — ripper, pallet forks and quick coupler pay fast for nearly every owner; auger, hydraulic breaker and thumb pay well when the work is frequent and named; cold planer, compaction plate and extra bucket widths rarely pay until a contract demands them. Bottom strip carries the payback formula.">
+  <rect width="680" height="480" fill="#F7F6F2"/>
+
+  <!-- Title -->
+  <text x="340" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1A1A1A">Which attachments pay?</text>
+
+  <!-- Tier 1 -->
+  <rect x="50" y="76" width="580" height="88" rx="10" fill="#EAF2EC" stroke="#2E5E3E" stroke-width="2"/>
+  <text x="70" y="106" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#2E5E3E">PAYS FAST — nearly every owner</text>
+  <text x="70" y="132" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#333">Ripper · Pallet forks · Quick coupler</text>
+  <text x="70" y="152" font-family="Arial, Helvetica, sans-serif" font-size="12" font-style="italic" fill="#6B6B6B">earn on ordinary work</text>
+
+  <!-- Tier 2 -->
+  <rect x="50" y="180" width="580" height="88" rx="10" fill="#FBF3DC" stroke="#B08A2E" stroke-width="2"/>
+  <text x="70" y="210" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#8A6412">PAYS WELL — when work is frequent</text>
+  <text x="70" y="236" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#333">Auger · Hydraulic breaker · Thumb</text>
+  <text x="70" y="256" font-family="Arial, Helvetica, sans-serif" font-size="12" font-style="italic" fill="#6B6B6B">buy when you can name the job</text>
+
+  <!-- Tier 3 -->
+  <rect x="50" y="284" width="580" height="88" rx="10" fill="#F7E9E6" stroke="#B04A3A" stroke-width="2"/>
+  <text x="70" y="314" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#B04A3A">RARELY PAYS — contract first</text>
+  <text x="70" y="340" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#333">Cold planer · Compaction plate · Extra widths</text>
+  <text x="70" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" font-style="italic" fill="#6B6B6B">rent until the work has a date</text>
+
+  <!-- Formula strip -->
+  <rect x="50" y="392" width="580" height="56" rx="10" fill="#121A24"/>
+  <text x="340" y="416" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#F7F6F2">payback = price ÷ (extra income per job × jobs per month)</text>
+  <text x="340" y="436" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-style="italic" fill="#F6C343">Hired, not owned.</text>
+</svg>
