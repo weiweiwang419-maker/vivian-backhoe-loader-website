@@ -1,0 +1,36 @@
+<svg viewBox="0 0 800 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Simplified global demand heat map for backhoe loaders: five horizontal bands colored by demand level — East Africa hottest, West Africa and Southeast Asia hot, Middle East North Africa and Latin America warm, mature markets quiet — with a legend of the three demand forces: infrastructure budgets, farm mechanization and city growth.">
+  <rect x="0" y="0" width="800" height="480" fill="#F5F1EA"/>
+  <text x="400" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#121A24">WHO BUYS THE WORLD'S BACKHOE LOADERS?</text>
+  <text x="400" y="78" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#6B6B6B">A factory-side map of global demand</text>
+
+  <!-- band 1: hottest -->
+  <rect x="90" y="105" width="620" height="58" rx="8" fill="#B04A3A"/>
+  <text x="115" y="135" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">EAST AFRICA</text>
+  <text x="115" y="152" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#F3D9D4">Kenya · Tanzania · Uganda — TLB culture, rural roads</text>
+  <text x="690" y="140" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">HOTTEST</text>
+
+  <!-- band 2: hot -->
+  <rect x="90" y="173" width="620" height="58" rx="8" fill="#D97B3F"/>
+  <text x="115" y="203" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">WEST AFRICA · SOUTHEAST ASIA</text>
+  <text x="115" y="220" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#FBE7D8">Nigeria projects · farm mechanization · mini classes</text>
+  <text x="690" y="208" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">HOT</text>
+
+  <!-- band 3: warm -->
+  <rect x="90" y="241" width="620" height="58" rx="8" fill="#E3B23C"/>
+  <text x="115" y="271" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#3A2E10">MIDDLE EAST · NORTH AFRICA · LATIN AMERICA</text>
+  <text x="115" y="288" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#5C4A1E">Project waves · fleet renewal · spec-savvy buyers</text>
+  <text x="690" y="276" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#3A2E10">WARM</text>
+
+  <!-- band 4: quiet -->
+  <rect x="90" y="309" width="620" height="58" rx="8" fill="#B9C2C9"/>
+  <text x="115" y="339" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#2A3238">NORTH AMERICA · WESTERN EUROPE · JAPAN</text>
+  <text x="115" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#465058">Mature dealer networks · second-hand fills the gap</text>
+  <text x="690" y="344" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#2A3238">QUIET</text>
+
+  <!-- forces strip -->
+  <rect x="90" y="387" width="620" height="46" rx="8" fill="#121A24"/>
+  <text x="400" y="407" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">THREE FORCES MOVE THE MAP</text>
+  <text x="400" y="425" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9FB0C0">infrastructure budgets · farm mechanization · city growth</text>
+
+  <text x="400" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#121A24">Demand converges where the three forces meet.</text>
+</svg>
