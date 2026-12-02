@@ -1,0 +1,35 @@
+<svg viewBox="0 0 800 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Simplified diagram comparing two backhoe loader price stacks: the left stack shows how an Indian on-road TLB price is built from ex-factory, dealer margin, taxes and finance; the right stack shows how a Chinese landed price is built from ex-works, sea freight, import duty and inland delivery; a yellow strip below reads compare stack to stack, not line to line.">
+  <rect x="0" y="0" width="800" height="480" fill="#F5F1EA"/>
+  <text x="400" y="48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#121A24">BULL BACKHOE LOADER PRICE</text>
+  <text x="400" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#6B6B6B">Two price stacks, one journey</text>
+
+  <!-- left stack -->
+  <text x="230" y="106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#121A24">INDIAN ON-ROAD TLB</text>
+  <rect x="110" y="118" width="240" height="52" rx="6" fill="#121A24"/>
+  <text x="230" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Ex-factory price</text>
+  <rect x="110" y="174" width="240" height="52" rx="6" fill="#2C3A48"/>
+  <text x="230" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Dealer + logistics</text>
+  <rect x="110" y="230" width="240" height="52" rx="6" fill="#4A5A6A"/>
+  <text x="230" y="262" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Taxes + registration</text>
+  <rect x="110" y="286" width="240" height="52" rx="6" fill="#6E7E8E"/>
+  <text x="230" y="318" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Finance + insurance</text>
+  <rect x="110" y="346" width="240" height="40" rx="6" fill="#8A6412"/>
+  <text x="230" y="372" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">= Pay at the dealership</text>
+
+  <!-- right stack -->
+  <text x="570" y="106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#121A24">CHINESE LANDED</text>
+  <rect x="450" y="118" width="240" height="52" rx="6" fill="#121A24"/>
+  <text x="570" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Ex-works / FOB price</text>
+  <rect x="450" y="174" width="240" height="52" rx="6" fill="#2C3A48"/>
+  <text x="570" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Sea freight</text>
+  <rect x="450" y="230" width="240" height="52" rx="6" fill="#4A5A6A"/>
+  <text x="570" y="262" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Import duty + clearance</text>
+  <rect x="450" y="286" width="240" height="52" rx="6" fill="#6E7E8E"/>
+  <text x="570" y="318" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Inland + first parts</text>
+  <rect x="450" y="346" width="240" height="40" rx="6" fill="#8A6412"/>
+  <text x="570" y="372" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">= Landed at your gate</text>
+
+  <!-- rule strip -->
+  <rect x="110" y="408" width="580" height="46" rx="8" fill="#F6C343"/>
+  <text x="400" y="437" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1A1A1A">Compare stack to stack — not line to line.</text>
+</svg>
