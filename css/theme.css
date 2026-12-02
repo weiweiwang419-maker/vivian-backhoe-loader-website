@@ -34,6 +34,7 @@ footer{background:#121A24!important}
 .logo{line-height:1.15}
 .logo .logo-sub{display:block;font-size:10px;font-weight:500;letter-spacing:.05em;color:rgba(255,255,255,.62)!important;margin-top:2px;white-space:nowrap}
 @media(max-width:900px){.logo .logo-sub{display:none}}
+@media(max-width:480px){.logo{font-size:15px!important;letter-spacing:.3px}}
 
 /* ---------- 页脚实体行 ---------- */
 .footer-entity{font-size:12.5px;color:rgba(255,255,255,.45)!important;margin-top:10px;letter-spacing:.02em}

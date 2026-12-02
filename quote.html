@@ -15,13 +15,13 @@
 <link rel="shortcut icon" href="favicon.ico?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Get a Quote | VIVIAN — Backhoe Loader Expert</title>
-<meta name="description" content="Request a detailed quote for any backhoe loader model. Tell me what you need — I'll send you a real price within 2 hours. No bots, no spam, just Vivian.">
+<title>Get a Quote | VIVIAN — Backhoe Loader &amp; Wheel Loader Expert</title>
+<meta name="description" content="Request a detailed quote for any backhoe loader or wheel loader model. Tell me what you need — I'll send you a real price within 2 hours. No bots, no spam, just Vivian.">
 <!-- Open Graph / Social Share -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.backhoemach.com/quote.html">
-<meta property="og:title" content="Get a Quote | VIVIAN — Backhoe Loader Expert">
-<meta property="og:description" content="Request a detailed quote for any backhoe loader model. Tell me what you need — I'll send you a real price within 2 hours. No bots, no spam, just Vivian.">
+<meta property="og:title" content="Get a Quote | VIVIAN — Backhoe Loader & Wheel Loader Expert">
+<meta property="og:description" content="Request a detailed quote for any backhoe loader or wheel loader model. Tell me what you need — I'll send you a real price within 2 hours. No bots, no spam, just Vivian.">
 <meta property="og:image" content="https://www.backhoemach.com/og-default.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,8 +29,8 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://www.backhoemach.com/quote.html">
-<meta name="twitter:title" content="Get a Quote | VIVIAN — Backhoe Loader Expert">
-<meta name="twitter:description" content="Request a detailed quote for any backhoe loader model. Tell me what you need — I'll send you a real price within 2 hours. No bots, no spam, just Vivian.">
+<meta name="twitter:title" content="Get a Quote | VIVIAN — Backhoe Loader & Wheel Loader Expert">
+<meta name="twitter:description" content="Request a detailed quote for any backhoe loader or wheel loader model. Tell me what you need — I'll send you a real price within 2 hours. No bots, no spam, just Vivian.">
 <meta name="twitter:image" content="https://www.backhoemach.com/og-default.jpg">
 <link rel="canonical" href="https://www.backhoemach.com/quote.html">
 <style>
@@ -180,6 +180,7 @@
 
   @media (max-width: 768px) {
     /* nav-links hidden on mobile - handled by hamburger menu CSS above */
+    .nav-links { display: none; }
     .nav-hamburger { display: block; }
     .nav-inner { padding: 0 24px; }
   }
@@ -399,6 +400,8 @@
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_next" value="https://www.backhoemach.com/quote.html?sent=1">
         <input type="text" name="_honey" style="display:none">
+        <input type="hidden" name="Referrer Page" id="referrerField" value="">
+        <input type="hidden" name="Landing Source" id="sourceField" value="">
 
         <div class="form-row">
           <div class="form-group">
@@ -482,6 +485,19 @@
             <label>Email (optional)</label>
             <input type="email" name="Email" placeholder="you@company.com">
           </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>What are you looking for? <span class="req">*</span></label>
+            <select name="Product Category" required>
+              <option value="">Select a category</option>
+              <option>Backhoe Loader</option>
+              <option>Wheel Loader</option>
+              <option>Attachments or spare parts</option>
+              <option>Not sure yet — help me choose</option>
+            </select>
+          </div>
           <div class="form-group">
             <label>Quantity needed <span class="req">*</span></label>
             <input type="number" name="Quantity" min="1" value="1" required>
@@ -492,27 +508,51 @@
           <label>Which machine are you interested in? <span class="req">*</span></label>
           <select name="Machine Model" required>
             <option value="">Select a model</option>
-            <option>BL 105-25 — Heavy Duty (10,870 kg)</option>
-            <option>BL 90-25 — Versatile (9,000 kg)</option>
-            <option>BL 80-25 — Balanced (8,000 kg)</option>
-            <option>BL 70-25 — Mid-Size (6,300 kg)</option>
-            <option>BL 45-18 — Compact (4,500 kg)</option>
-            <option>BL 35-12 — Small (3,500 kg)</option>
-            <option>BL 15-06 Mini — Electric (1,500 kg)</option>
-            <option>Not sure yet — help me choose</option>
+            <optgroup label="— Backhoe Loaders —">
+              <option>BL 105-25 — Heavy Duty (10,870 kg)</option>
+              <option>BL 90-25 — Versatile (9,000 kg)</option>
+              <option>BL 80-25 — Balanced (8,000 kg)</option>
+              <option>BL 70-25 — Mid-Size (6,300 kg)</option>
+              <option>BL 45-18 — Compact (4,500 kg)</option>
+              <option>BL 35-12 — Small (3,500 kg)</option>
+              <option>BL 15-06 Mini — Electric (1,500 kg)</option>
+            </optgroup>
+            <optgroup label="— Wheel Loaders —">
+              <option>TL series — tell me the model in the requirements box</option>
+              <option>Not sure yet — recommend one for my job</option>
+            </optgroup>
+            <optgroup label="— Other —">
+              <option>Attachments or parts only</option>
+              <option>Not sure yet — help me choose</option>
+            </optgroup>
           </select>
         </div>
 
-        <div class="form-group">
-          <label>When do you need it? (optional)</label>
-          <select name="Delivery Timeline">
-            <option value="">Select timeline</option>
-            <option>ASAP — urgent</option>
-            <option>1-3 months</option>
-            <option>3-6 months</option>
-            <option>6+ months — planning ahead</option>
-            <option>Just researching for now</option>
-          </select>
+        <div class="form-row">
+          <div class="form-group">
+            <label>When do you need it? (optional)</label>
+            <select name="Delivery Timeline">
+              <option value="">Select timeline</option>
+              <option>ASAP — urgent</option>
+              <option>1-3 months</option>
+              <option>3-6 months</option>
+              <option>6+ months — planning ahead</option>
+              <option>Just researching for now</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Where did you find me? (optional)</label>
+            <select name="Found Via">
+              <option value="">Select one</option>
+              <option>Google search</option>
+              <option>YouTube</option>
+              <option>Facebook</option>
+              <option>LinkedIn</option>
+              <option>B2B platform or directory</option>
+              <option>Friend or colleague</option>
+              <option>Other</option>
+            </select>
+          </div>
         </div>
 
         <div class="form-group">
@@ -634,6 +674,17 @@
     document.getElementById('successMsg').classList.add('show');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
+  try {
+    var ref = document.referrer || 'direct';
+    if (ref.indexOf('backhoemach.com') !== -1) {
+      var m = ref.match(/([a-z0-9\-]+\.html)/i);
+      ref = m ? ('internal: ' + m[1]) : 'internal';
+    }
+    document.getElementById('referrerField').value = ref;
+    var params = new URLSearchParams(window.location.search);
+    var src = params.get('utm_source') || params.get('source') || '';
+    if (src) document.getElementById('sourceField').value = src;
+  } catch(e) {}
 </script>
 
 
