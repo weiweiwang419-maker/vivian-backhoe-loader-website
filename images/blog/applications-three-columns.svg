@@ -1,0 +1,34 @@
+<svg viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three columns: Construction, Agriculture, Municipal — eight backhoe loader applications and one machine.">
+  <rect x="0" y="0" width="760" height="500" fill="#F5F1EA"/>
+  <!-- Construction column -->
+  <rect x="26" y="26" width="228" height="300" rx="14" fill="#FFFFFF" stroke="#E2DED4" stroke-width="2"/>
+  <rect x="26" y="26" width="228" height="52" rx="14" fill="#121A24"/>
+  <rect x="26" y="60" width="228" height="20" fill="#121A24"/>
+  <text x="140" y="61" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="800" fill="#FFFFFF">CONSTRUCTION</text>
+  <text x="140" y="128" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Trenching</text>
+  <text x="140" y="180" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Foundations</text>
+  <text x="140" y="232" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Loading</text>
+  <text x="140" y="284" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Demolition</text>
+  <!-- Agriculture column -->
+  <rect x="266" y="26" width="228" height="300" rx="14" fill="#FFFFFF" stroke="#E2DED4" stroke-width="2"/>
+  <rect x="266" y="26" width="228" height="52" rx="14" fill="#2E5E3F"/>
+  <rect x="266" y="60" width="228" height="20" fill="#2E5E3F"/>
+  <text x="380" y="61" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="800" fill="#FFFFFF">AGRICULTURE</text>
+  <text x="380" y="128" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Land clearing</text>
+  <text x="380" y="166" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Ponds · dams</text>
+  <text x="380" y="228" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Fence posts</text>
+  <text x="380" y="266" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Farm holes</text>
+  <!-- Municipal column -->
+  <rect x="506" y="26" width="228" height="300" rx="14" fill="#FFFFFF" stroke="#E2DED4" stroke-width="2"/>
+  <rect x="506" y="26" width="228" height="52" rx="14" fill="#8A6412"/>
+  <rect x="506" y="60" width="228" height="20" fill="#8A6412"/>
+  <text x="620" y="61" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="800" fill="#FFFFFF">MUNICIPAL</text>
+  <text x="620" y="128" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Road cuts</text>
+  <text x="620" y="166" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Drainage</text>
+  <text x="620" y="228" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Seasonal</text>
+  <text x="620" y="266" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#121A24">Emergency</text>
+  <!-- bottom strip -->
+  <rect x="26" y="352" width="708" height="122" rx="12" fill="#121A24"/>
+  <text x="380" y="404" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">8 Applications · 1 Machine</text>
+  <text x="380" y="448" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" fill="#C9CDD3">Check all eight before you buy</text>
+</svg>
