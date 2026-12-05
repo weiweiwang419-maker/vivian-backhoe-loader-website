@@ -1,0 +1,35 @@
+<svg viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fleet growth path in three stages: one backhoe loader doing every job; a growth trigger arrives; then a pair — backhoe loader for precise digging, wheel loader for bulk material movement.">
+  <defs>
+    <marker id="arrowT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="500" fill="#F5F1EA"/>
+  <text x="380" y="52" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800" fill="#121A24">ONE MACHINE → ONE PAIR</text>
+  <!-- Stage 1 -->
+  <rect x="26" y="92" width="220" height="180" rx="14" fill="#121A24"/>
+  <text x="136" y="140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">STAGE 1</text>
+  <text x="136" y="186" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#C3CDD7">One backhoe</text>
+  <text x="136" y="228" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#C3CDD7">every job</text>
+  <!-- Stage 2 -->
+  <rect x="270" y="92" width="220" height="180" rx="14" fill="#8A6412"/>
+  <text x="380" y="140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">STAGE 2</text>
+  <text x="380" y="186" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#F6E4C3">The trigger</text>
+  <text x="380" y="228" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#F6E4C3">arrives</text>
+  <!-- Stage 3 -->
+  <rect x="514" y="92" width="220" height="180" rx="14" fill="#0F6E56"/>
+  <text x="624" y="140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">STAGE 3</text>
+  <text x="624" y="186" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#CFEDE1">One pair</text>
+  <text x="624" y="228" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#CFEDE1">both earning</text>
+  <!-- arrows -->
+  <path d="M250 182 L264 182" fill="none" stroke="#5F5E5A" stroke-width="2.5" marker-end="url(#arrowT)"/>
+  <path d="M494 182 L508 182" fill="none" stroke="#5F5E5A" stroke-width="2.5" marker-end="url(#arrowT)"/>
+  <!-- stage labels under boxes -->
+  <text x="136" y="304" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="23" fill="#5F5E5A">dig · load · haul</text>
+  <text x="380" y="304" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="23" fill="#5F5E5A">2 sites · volume</text>
+  <text x="624" y="304" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="23" fill="#5F5E5A">dig + bulk move</text>
+  <!-- bottom strip -->
+  <rect x="26" y="346" width="708" height="128" rx="12" fill="#121A24"/>
+  <text x="380" y="404" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">Bought on a trigger,</text>
+  <text x="380" y="448" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">not on ambition</text>
+</svg>
