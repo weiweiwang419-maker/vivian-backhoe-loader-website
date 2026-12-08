@@ -223,10 +223,10 @@
   .gallery-360 img { display: block; }
   @media (max-width: 768px) {
     .gallery-360 { padding-left: 24px !important; padding-right: 24px !important; }
-    .gallery-360 > div > div[style*="grid-template-columns: 2fr 1fr"],
-    .gallery-360 > div > div[style*="grid-template-columns: 1fr 1fr 1fr"] { grid-template-columns: 1fr !important; }
-    .gallery-360 > div > div[style*="grid-template-columns: 2fr 1fr"] img { height: 280px !important; }
-    .gallery-360 > div > div[style*="grid-template-columns: 1fr 1fr 1fr"] img { height: 220px !important; }
+    .gallery-360 div[style*="grid-template-columns: 2fr 1fr"],
+    .gallery-360 div[style*="grid-template-columns: 1fr 1fr 1fr"],
+    .gallery-360 div[style*="grid-template-columns: 1fr 1fr"] { grid-template-columns: 1fr !important; }
+    .gallery-360 div[style*="grid-template-columns: 1fr 1fr"] img { height: 260px !important; }
   }
 
   /* FAQ Section */
@@ -447,8 +447,8 @@
 <section class="product-hero">
   <div class="product-top">
     <div class="product-gallery">
-      <img src="images/products/tl-series-hero.jpg" alt="Blue AOLITE TL series telescopic loader working in a grain yard" style="margin-bottom: 12px;" loading="lazy">
-      <img src="images/products/tl-series-red-front.jpg" alt="Two red AOLITE TL series telescopic loaders, front view in the factory yard" style="border-radius: 8px;" loading="lazy">
+      <img src="images/products/tl3000-1.jpg" alt="Blue AOLITE TL3000 telescopic wheel loader, three-quarter view in the factory yard" style="margin-bottom: 12px;" loading="lazy">
+      <img src="images/products/tl1000-1.jpg" alt="Red AOLITE TL1000 telescopic loader with its boom raised" style="border-radius: 8px;" loading="lazy">
     </div>
     <div>
       <div style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--primary); font-weight: 600; margin-bottom: 8px;">New line · Telescopic loaders</div>
@@ -463,24 +463,72 @@
   </div>
 </section>
 
-<!-- Real photos -->
+<!-- Real photos, grouped by model -->
 <section class="gallery-360" style="padding: 80px 40px; background: #fff;">
   <div style="max-width: 1280px; margin: 0 auto;">
     <div style="font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: var(--primary); font-weight: 600; margin-bottom: 12px;">Real units, real yard</div>
-    <h2 style="font-size: 32px; font-weight: 700; margin-bottom: 12px; letter-spacing: -0.5px;">The TL line, from the yard</h2>
-    <p style="font-size: 16px; color: var(--text-light); margin-bottom: 48px; max-width: 700px;">These are our own machines photographed in the factory yard and on a working site — not catalog renders. Colors and details vary with the build you order.</p>
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
-      <img src="images/products/tl-series-blue-yard.jpg" alt="Blue AOLITE TL series telescopic loader in front of a grain pile" style="width: 100%; height: 420px; object-fit: cover; border-radius: 8px;" loading="lazy">
-      <img src="images/products/tl-series-red-side.jpg" alt="Red TL series telescopic loader — boom, quick coupler and front wheel detail" style="width: 100%; height: 420px; object-fit: cover; border-radius: 8px;" loading="lazy">
-    </div>
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
-      <div>
-        <img src="images/products/tl-series-red-profile.jpg" alt="Full side profile of a red TL series telescopic wheel loader" style="width: 100%; height: 280px; object-fit: contain; background: #F7F6F2; border-radius: 8px;" loading="lazy">
-        <p style="font-size: 13px; color: var(--text-light); margin-top: 12px; letter-spacing: 0.5px;">Side profile — telescopic boom and quick-coupler bucket</p>
+    <h2 style="font-size: 32px; font-weight: 700; margin-bottom: 12px; letter-spacing: -0.5px;">Four models, photographed one by one</h2>
+    <p style="font-size: 16px; color: var(--text-light); margin-bottom: 48px; max-width: 760px;">Every photo below is a real machine from our own yard, grouped by the exact model. When you ask for a quote, ask for the build sheet for that model — colors and details change with the unit you order.</p>
+
+    <!-- TL800 -->
+    <div style="margin-bottom: 56px;">
+      <div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 16px;">
+        <span style="font-size: 13px; letter-spacing: 2px; font-weight: 700; color: var(--accent);">TL800</span>
+        <span style="font-size: 18px; font-weight: 700;">The compact one · 600 kg</span>
+        <span style="font-size: 14px; color: var(--text-light);">Teal compact telescopic loader, 1,260 mm wide</span>
       </div>
-      <div>
-        <img src="images/products/tl-series-cab.jpg" alt="TL series cab detail — steering wheel and controls" style="width: 100%; height: 280px; object-fit: cover; border-radius: 8px;" loading="lazy">
-        <p style="font-size: 13px; color: var(--text-light); margin-top: 12px; letter-spacing: 0.5px;">Cab — steering and controls</p>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+        <img src="images/products/tl800-1.jpg" alt="Teal AOLITE TL800 compact telescopic loader, side view" style="width: 100%; height: 340px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl800-2.jpg" alt="Teal AOLITE TL800 compact telescopic loader, three-quarter front view" style="width: 100%; height: 340px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl800-3.jpg" alt="AOLITE TL800 compact loader, rear view" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl800-4.jpg" alt="AOLITE TL800 compact loader, front view with bucket" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;" loading="lazy">
+      </div>
+    </div>
+
+    <!-- TL1000 -->
+    <div style="margin-bottom: 56px;">
+      <div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 16px;">
+        <span style="font-size: 13px; letter-spacing: 2px; font-weight: 700; color: var(--accent);">TL1000</span>
+        <span style="font-size: 18px; font-weight: 700;">The one-ton all-rounder · 1,000 kg</span>
+        <span style="font-size: 14px; color: var(--text-light);">Red telescopic loader with extended boom</span>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+        <img src="images/products/tl1000-1.jpg" alt="Red AOLITE TL1000 telescopic loader with boom fully extended" style="width: 100%; height: 340px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl1000-3.jpg" alt="Red AOLITE TL1000 telescopic loader, rear three-quarter view" style="width: 100%; height: 340px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl1000-2.jpg" alt="Red AOLITE TL1000 telescopic loader, front view with bucket" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl1000-4.jpg" alt="Red AOLITE TL1000 telescopic loader, side three-quarter view" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px;" loading="lazy">
+      </div>
+    </div>
+
+    <!-- TL2500 -->
+    <div style="margin-bottom: 56px;">
+      <div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 16px;">
+        <span style="font-size: 13px; letter-spacing: 2px; font-weight: 700; color: var(--accent);">TL2500</span>
+        <span style="font-size: 18px; font-weight: 700;">Truck-loading class · 2,500 kg</span>
+        <span style="font-size: 14px; color: var(--text-light);">Yellow telescopic loader, boom raised high</span>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+        <img src="images/products/tl2500-1.jpg" alt="Yellow AOLITE TL2500 telescopic loader with boom raised, three-quarter view" style="width: 100%; height: 340px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl2500-2.jpg" alt="Yellow AOLITE TL2500 telescopic loader with bucket lifted high" style="width: 100%; height: 340px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl2500-3.jpg" alt="Yellow AOLITE TL2500 telescopic loader, front three-quarter view" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl2500-5.jpg" alt="Yellow AOLITE TL2500 telescopic loader, rear three-quarter view" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl2500-4.jpg" alt="Yellow AOLITE TL2500 telescopic loader with boom extended, side view" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;" loading="lazy">
+      </div>
+    </div>
+
+    <!-- TL3000 -->
+    <div>
+      <div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 16px;">
+        <span style="font-size: 13px; letter-spacing: 2px; font-weight: 700; color: var(--accent);">TL3000</span>
+        <span style="font-size: 18px; font-weight: 700;">The heavy cycle · 2,800 kg</span>
+        <span style="font-size: 14px; color: var(--text-light);">Blue telescopic loader, multiple angles</span>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+        <img src="images/products/tl3000-1.jpg" alt="Blue AOLITE TL3000 telescopic loader, three-quarter front view" style="width: 100%; height: 340px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl3000-3.jpg" alt="Blue AOLITE TL3000 telescopic loader, side three-quarter view" style="width: 100%; height: 340px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl3000-2.jpg" alt="AOLITE TL3000 telescopic loader, rear view" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl3000-4.jpg" alt="AOLITE TL3000 telescopic loader, front view with bucket" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;" loading="lazy">
+        <img src="images/products/tl3000-5.jpg" alt="Blue AOLITE TL3000 telescopic loader, side profile" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;" loading="lazy">
       </div>
     </div>
   </div>
@@ -556,7 +604,7 @@
 
 <section class="vivian-take">
   <div class="take-grid">
-    <div class="take-photo"><img src="images/products/tl-series-lineup.jpg" alt="AOLITE machines lined up in the factory yard" loading="lazy"></div>
+    <div class="take-photo"><img src="images/products/tl3000-3.jpg" alt="Blue AOLITE TL3000 telescopic loader in the factory yard" loading="lazy"></div>
     <div class="take-content">
       <div style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 8px;">Vivian's take</div>
       <h2>This is usually the second machine, not the first.</h2>
