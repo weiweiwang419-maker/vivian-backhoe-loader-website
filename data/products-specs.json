@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-10-28",
+  "last_updated": "2026-12-19",
   "schema_version": "1.0",
   "groups": [
     {
@@ -142,6 +142,7 @@
         "warranty": "12 months / 1,500 hours"
       }
     },
+
     {
       "id": "bl70-25",
       "name": "BL 70-25",
@@ -160,6 +161,26 @@
         "transmission": "265 hydraulic torque converter",
         "tires": "16/70-20",
         "overall_dimensions": "6,200 x 2,000 x 2,900 mm",
+        "warranty": "12 months / 1,500 hours"
+      }
+    },    {
+      "id": "bl75-26",
+      "name": "BL 75-26",
+      "tagline": "7.7-ton class \u2014 deep 4.1 m dig, 2 per 40ft container",
+      "url": "product-bl75-26.html",
+      "image": "images/products/bl75-26-front.jpg",
+      "specs": {
+        "power_system": "Yunnei Diesel",
+        "rated_power": "76 kW",
+        "max_speed": "30 km/h",
+        "operating_weight": "7,680 kg",
+        "max_dig_depth": "4,100 mm",
+        "max_dump_height": "2,760 mm",
+        "loader_bucket": "1.3 m\u00b3",
+        "backhoe_bucket": "0.3 m\u00b3",
+        "transmission": "4F / 4R, mechanical high-low",
+        "tires": "16/70-24",
+        "overall_dimensions": "7,500 x 2,380 x 3,630 mm",
         "warranty": "12 months / 1,500 hours"
       }
     },
@@ -205,6 +226,7 @@
         "warranty": "12 months / 1,500 hours"
       }
     },
+
     {
       "id": "bl90-25",
       "name": "BL 90-25",
@@ -223,6 +245,26 @@
         "transmission": "Hydraulic torque converter",
         "tires": "14\u201317.5 / 19.5L\u201324",
         "overall_dimensions": "7,000 x 2,200 x 3,300 mm",
+        "warranty": "12 months / 1,500 hours"
+      }
+    },    {
+      "id": "bl100-30",
+      "name": "BL 100-30",
+      "tagline": "10-ton class \u2014 3 t loader, 1.7 m\u00b3 bucket",
+      "url": "product-bl100-30.html",
+      "image": "images/products/bl100-30-front.jpg",
+      "specs": {
+        "power_system": "Yunnei 4108 Diesel",
+        "rated_power": "92 kW",
+        "max_speed": "30 km/h",
+        "operating_weight": "10,180 kg",
+        "max_dig_depth": "4,200 mm",
+        "max_dump_height": "3,460 mm",
+        "loader_bucket": "1.7 m\u00b3",
+        "backhoe_bucket": "0.4 m\u00b3",
+        "transmission": "4F / 4R, mechanical high-low",
+        "tires": "17.5-25",
+        "overall_dimensions": "8,000 x 2,350 x 3,730 mm",
         "warranty": "12 months / 1,500 hours"
       }
     },
