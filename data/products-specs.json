@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-26",
   "schema_version": "1.0",
   "groups": [
     {
@@ -164,6 +164,27 @@
         "warranty": "12 months / 1,500 hours"
       }
     },    {
+      "id": "bl70-25t",
+      "name": "BL 70-25T",
+      "tagline": "7.9-ton class \u2014 rotating three-section telescopic boom, 6,750 mm lift",
+      "url": "product-bl70-25t.html",
+      "image": "images/products/bl70-25t-front.jpg",
+      "specs": {
+        "power_system": "Yunnei 4102 Diesel",
+        "rated_power": "60 kW",
+        "max_speed": "30 km/h",
+        "operating_weight": "7,900 kg",
+        "max_dig_depth": "3,830 mm",
+        "max_dump_height": "6,750 mm (max boom lift)",
+        "loader_bucket": "1.3-1.5 m\u00b3",
+        "backhoe_bucket": "0.3 m\u00b3",
+        "transmission": "4F/4R, mechanical high/low",
+        "tires": "16/70-20",
+        "overall_dimensions": "7,080 x 2,225 x 3,439 mm",
+        "warranty": "12 months / 1,500 hours"
+      }
+    },
+    {
       "id": "bl75-26",
       "name": "BL 75-26",
       "tagline": "7.7-ton class \u2014 deep 4.1 m dig, 2 per 40ft container",
